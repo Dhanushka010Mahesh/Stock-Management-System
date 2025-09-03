@@ -131,6 +131,24 @@
     <Compile Include="ADMIN\frm_AdminMain.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="ADMIN\frm_Group.Designer.vb">
+      <DependentUpon>frm_Group.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ADMIN\frm_Group.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMIN\frm_ManageStock.Designer.vb">
+      <DependentUpon>frm_ManageStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ADMIN\frm_ManageStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ADMIN\frm_Products.Designer.vb">
+      <DependentUpon>frm_Products.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ADMIN\frm_Products.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="dbConnection.vb" />
     <Compile Include="frm_login.Designer.vb">
       <DependentUpon>frm_login.vb</DependentUpon>
@@ -138,10 +156,10 @@
     <Compile Include="frm_login.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frm_ManageUsers.vb">
+    <Compile Include="ADMIN\frm_ManageUsers.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frm_ManageUsers.Designer.vb">
+    <Compile Include="ADMIN\frm_ManageUsers.Designer.vb">
       <DependentUpon>frm_ManageUsers.vb</DependentUpon>
       <SubType>Form</SubType>
     </Compile>
@@ -175,10 +193,22 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="ADMIN\frm_AdminMain.resx">
+      <DependentUpon>frm_AdminMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMIN\frm_Group.resx">
+      <DependentUpon>frm_Group.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMIN\frm_ManageStock.resx">
+      <DependentUpon>frm_ManageStock.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ADMIN\frm_Products.resx">
+      <DependentUpon>frm_Products.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frm_login.resx">
       <DependentUpon>frm_login.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frm_ManageUsers.resx">
+    <EmbeddedResource Include="ADMIN\frm_ManageUsers.resx">
       <DependentUpon>frm_ManageUsers.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
@@ -186,6 +216,9 @@
       <LastGenOutput>Resources.Designer.vb</LastGenOutput>
       <CustomToolNamespace>My.Resources</CustomToolNamespace>
       <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="STORE\frm_StoreMain.resx">
+      <DependentUpon>frm_StoreMain.vb</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>

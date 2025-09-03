@@ -1,9 +1,7 @@
 ﻿Imports MySql.Data.MySqlClient
 Public Class frm_login
     Private Sub frm_login_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        If Not dbconn() Then
-            MessageBox.Show("Database connection failed. Please check your MySQL server.", pro_title, MessageBoxButtons.OK, MessageBoxIcon.Error)
-        End If
+        dbconn()
     End Sub
 
     Private Sub btnExit_Click(sender As Object, e As EventArgs) Handles btnExit.Click
