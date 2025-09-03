@@ -1,0 +1,41 @@
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio temporary files
+*.log
+*.tlog
+*.lastbuildstate
+
+# NuGet packages
+*.nupkg
+packages/
+# Auto-generated files
+*.designer.vb
+*.pdb
+*.cache
+*.resharper
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# Others
+*.dbmdl
+*.bak
+
+# Visual Studio temporary files
+.vs/
